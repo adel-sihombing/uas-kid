@@ -1,12 +1,12 @@
 # UAS Keamanan dan Integritas Data: Mengirim Dokumen Rahasia
 
 Kelas 2025G
-
+**
 Program Studi S-1 Sains Data
 
 Universitas Negeri Surabaya
 
-Semester Gasal 2026/2027
+Semester Gasal 2026/2027**
 
 ## Anggota
 | No | Nama | NIM |
