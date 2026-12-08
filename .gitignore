@@ -1,0 +1,5 @@
+kunci_privat.pem
+*.enc
+*.pkt
+attack_artifacts/
+*_serangan*
